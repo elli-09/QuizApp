@@ -1,0 +1,14 @@
+D:\QuizApp\AppQuiz\bin\Debug\net10.0\AppQuiz.exe
+D:\QuizApp\AppQuiz\bin\Debug\net10.0\AppQuiz.deps.json
+D:\QuizApp\AppQuiz\bin\Debug\net10.0\AppQuiz.runtimeconfig.json
+D:\QuizApp\AppQuiz\bin\Debug\net10.0\AppQuiz.dll
+D:\QuizApp\AppQuiz\bin\Debug\net10.0\AppQuiz.pdb
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.AssemblyInfoInputs.cache
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.AssemblyInfo.cs
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.csproj.CoreCompileInputs.cache
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.dll
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\refint\AppQuiz.dll
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.pdb
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.genruntimeconfig.cache
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\ref\AppQuiz.dll
