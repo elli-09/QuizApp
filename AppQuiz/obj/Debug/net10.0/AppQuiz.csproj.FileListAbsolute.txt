@@ -12,3 +12,4 @@ D:\QuizApp\AppQuiz\obj\Debug\net10.0\refint\AppQuiz.dll
 D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.pdb
 D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.genruntimeconfig.cache
 D:\QuizApp\AppQuiz\obj\Debug\net10.0\ref\AppQuiz.dll
+D:\QuizApp\AppQuiz\obj\Debug\net10.0\AppQuiz.sourcelink.json
